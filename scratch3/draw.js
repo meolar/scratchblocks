@@ -155,7 +155,7 @@ export default class SVG {
     })
   }
 
-    static octagonalRect(w, h, props) {
+    static octagonRect(w, h, props) {
     const c = h / 4
     return SVG.path({
       ...props,
